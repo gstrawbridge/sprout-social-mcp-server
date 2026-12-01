@@ -31,6 +31,10 @@
 
 A Model Context Protocol server for Sprout Social analytics, inbox messages, social listening, content publishing, media uploads, and support cases. It works with Claude, GPT, and other MCP clients.
 
+## Attribution
+
+This is cloned github repo from Oliver Ames :: https://github.com/oliverames/sprout-mcp-server
+
 ## Why this exists
 
 Sprout Social's API can answer questions and create drafts without a trip through the dashboard for each operation. This server makes those calls available to MCP clients and adds a few workflows for common reporting, campaign, and case-triage jobs.
